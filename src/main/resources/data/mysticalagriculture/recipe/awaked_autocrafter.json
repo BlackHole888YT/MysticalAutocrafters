@@ -1,0 +1,41 @@
+{
+  "type": "mysticalagriculture:awakening",
+  "essences": [
+    {
+      "id": "mysticalagriculture:air_essence",
+      "count": 40
+    },
+    {
+      "id": "mysticalagriculture:earth_essence",
+      "count": 40
+    },
+    {
+      "id": "mysticalagriculture:water_essence",
+      "count": 40
+    },
+    {
+      "id": "mysticalagriculture:fire_essence",
+      "count": 40
+    }
+  ],
+  "input": {
+    "item": "mystical_autocrafters:supremium_autocrafter"
+  },
+  "ingredients": [
+    {
+      "item": "mysticalagriculture:awakend_supremium_gemstone_block"
+    },
+    {
+      "item": "mysticalagriculture:awakend_supremium_gemstone_block"
+    },
+    {
+      "item": "mysticalagriculture:awakend_supremium_gemstone_block"
+    },
+    {
+      "item": "mysticalagriculture:awakend_supremium_gemstone_block"
+    }
+  ],
+  "result": {
+    "id": "mystical_autocrafters:awakened_autocrafters"
+  }
+}

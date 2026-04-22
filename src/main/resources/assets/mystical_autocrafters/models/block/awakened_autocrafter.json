@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "up": "mystical_autocrafters:block/awakened_top",
+    "particle": "mystical_autocrafters:block/awakened_side",
+    "down": "mystical_autocrafters:block/awakened_side",
+    "north": "mystical_autocrafters:block/awakened_side",
+    "south": "mystical_autocrafters:block/awakened_side",
+    "west": "mystical_autocrafters:block/awakened_side",
+    "east": "mystical_autocrafters:block/awakened_side"
+  }
+}

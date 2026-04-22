@@ -1,0 +1,18 @@
+{
+  "mystical_autocrafters.gui.inferium.autocrafter_name": "Инфериевый Автокрафтер",
+  "mystical_autocrafters.gui.awakened.autocrafter_name": "Пробужденный Супремиевый Автокрафтер",
+  "mystical_autocrafters.gui.imperium.autocrafter_name": "Империумовый Автокрафтер",
+  "mystical_autocrafters.gui.insanium.autocrafter_name": "Инсаниумовый Автокрафтер",
+  "mystical_autocrafters.gui.prudentium.autocrafter_name": "Прудентиевый Автокрафтер",
+  "mystical_autocrafters.gui.supremium.autocrafter_name": "Супремиевый Автокрафтер",
+  "mystical_autocrafters.gui.tertium.autocrafter_name": "Тертиевый Автокрафтер",
+  "block.mystical_autocrafters.inferium_autocrafter": "Инфериевый Автокрафтер",
+  "block.mystical_autocrafters.prudentium_autocrafter": "Прудентиевый Автокрафтер",
+  "block.mystical_autocrafters.tertium_autocrafter": "Тертиевый Автокрафтер",
+  "block.mystical_autocrafters.imperium_autocrafter": "Империумовый Автокрафтер",
+  "block.mystical_autocrafters.supremium_autocrafter": "Супремиевый Автокрафтер",
+  "block.mystical_autocrafters.awakened_autocrafter": "Пробужденный Супремиевый Автокрафтер",
+  "block.mystical_autocrafters.insanium_autocrafter": "Инсаниумовый Автокрафтер",
+  "item.mystical_autocrafters.prosperity_gear": "Процветающая Шестерня",
+  "mystical_autocrafters.tab.mystical_autocrafters_tab": "Mystical Autocrafters"
+}

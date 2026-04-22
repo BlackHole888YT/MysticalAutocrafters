@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "mysticalagriculture:prosperity_ingot"
+    },
+    "D": {
+      "item": "mysticalagriculture:prosperity_gemstone"
+    }
+  },
+  "pattern": [
+    " P ",
+    "PDP",
+    " P "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystical_autocrafters:prosperity_gear"
+  }
+}

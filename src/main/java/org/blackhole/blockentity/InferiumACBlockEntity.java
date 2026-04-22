@@ -1,0 +1,45 @@
+package org.blackhole.blockentity;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.network.chat.Component;
+import net.minecraft.world.entity.player.Inventory;
+import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.level.block.state.BlockState;
+import org.blackhole.AutoCraftersValues;
+import org.blackhole.BaseACBlockEntity;
+import org.blackhole.ModBlockEntities;
+import org.blackhole.gui.gui_tiers.InferiumACMenu;
+import org.jetbrains.annotations.Nullable;
+
+import static org.blackhole.AutoCraftersValues.energyAC;
+import static org.blackhole.AutoCraftersValues.speedAC;
+
+public class InferiumACBlockEntity extends BaseACBlockEntity {
+
+    public InferiumACBlockEntity(BlockPos pos, BlockState state) {
+        super(ModBlockEntities.INFERIUM_AC_BE.get(), pos, state);
+    }
+
+    @Override
+    public int getCraftTime() {
+        return speedAC(AutoCraftersValues.Tiers.INFERIUM);
+    }
+
+    @Override
+    public int getEnergyPerTick() {
+        return energyAC(AutoCraftersValues.Tiers.INFERIUM);
+    }
+
+    // Заголовок интерфейса
+    @Override
+    public Component getDisplayName() {
+        return Component.translatable("mystical_autocrafters.gui.inferium.autocrafter_name");
+    }
+
+    @Nullable
+    @Override
+    public AbstractContainerMenu createMenu(int id, Inventory playerInv, Player player) {
+        return new InferiumACMenu(id, playerInv, this.inventory, this.data);
+    }
+}

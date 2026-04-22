@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "mysticalagradditions:insanium_gemstone_block"
+    },
+    "C": {
+      "item": "mystical_autocrafters:awakened_autocrafter"
+    },
+    "G": {
+      "item": "mystical_autocrafters:prosperity_gear"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "L": {
+      "item": "mysticalagriculture:machine_frame"
+    }
+  },
+  "pattern": [
+    "SCS",
+    "GHG",
+    "SLS"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystical_autocrafters:insanium_autocrafter"
+  }
+}

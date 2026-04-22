@@ -1,0 +1,18 @@
+{
+  "mystical_autocrafters.gui.inferium.autocrafter_name": "Inferium Autocrafter",
+  "mystical_autocrafters.gui.awakened.autocrafter_name": "Awakened Supremium Autocrafter",
+  "mystical_autocrafters.gui.imperium.autocrafter_name": "Imperium Autocrafter",
+  "mystical_autocrafters.gui.insanium.autocrafter_name": "Insanium Autocrafter",
+  "mystical_autocrafters.gui.prudentium.autocrafter_name": "Prudentium Autocrafter",
+  "mystical_autocrafters.gui.supremium.autocrafter_name": "Supremium Autocrafter",
+  "mystical_autocrafters.gui.tertium.autocrafter_name": "Tertium Autocrafter",
+  "block.mystical_autocrafters.inferium_autocrafter": "Inferium Autocrafter",
+  "block.mystical_autocrafters.prudentium_autocrafter": "Prudentium Autocrafter",
+  "block.mystical_autocrafters.tertium_autocrafter": "Tertium Autocrafter",
+  "block.mystical_autocrafters.imperium_autocrafter": "Imperium Autocrafter",
+  "block.mystical_autocrafters.supremium_autocrafter": "Supremium Autocrafter",
+  "block.mystical_autocrafters.awakened_autocrafter": "Awakened Supremium Autocrafter",
+  "block.mystical_autocrafters.insanium_autocrafter": "Insanium Autocrafter",
+  "item.mystical_autocrafters.prosperity_gear": "Prosperity Gear",
+  "mystical_autocrafters.tab.mystical_autocrafters_tab": "Mystical Autocrafters"
+}
